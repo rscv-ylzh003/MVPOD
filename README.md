@@ -40,7 +40,7 @@ MVPOD
 
 ## License
 
-This dataset is released under the [MIT license](LICENSE). 
+This dataset is released under the [CC BY-NC 4.0 License](LICENSE). 
 Please make sure to properly cite this dataset if you use it in your research.
 
 ## Citation
